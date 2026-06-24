@@ -1,0 +1,14 @@
+-- Cria o banco de dados
+CREATE DATABASE ESCOLA;
+
+-- Seleciona o banco de dados
+USE ESCOLA;
+
+-- Cria a tabela ALUNO
+CREATE TABLE ALUNO (
+    ID INT NOT NULL AUTO_INCREMENT,
+    NOME VARCHAR(100) NOT NULL,
+    EMAIL VARCHAR(100),
+    ENDERECO VARCHAR(200),
+    PRIMARY KEY (ID)
+);
